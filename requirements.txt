@@ -1,0 +1,7 @@
+# Orchestration is inferred from this file: "langgraph" here makes discovery
+# report LangGraph rather than falling back to Custom.
+langgraph==0.2.45
+langchain==0.3.7
+anthropic==0.40.0
+fastapi==0.115.0
+uvicorn==0.32.0
